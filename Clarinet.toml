@@ -1,0 +1,19 @@
+[project]
+name = 'Blockchain-Based-Public-Pawn-Shop-and-Second-Hand-Dealer-Oversight-System'
+description = ''
+authors = []
+telemetry = true
+cache_dir = './.cache'
+requirements = []
+[contracts.police-coordination]
+path = 'contracts/police-coordination.clar'
+clarity_version = 2
+epoch = 2.5
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
